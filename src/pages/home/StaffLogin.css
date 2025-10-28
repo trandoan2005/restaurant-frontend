@@ -1,0 +1,303 @@
+/* StaffLogin.css */
+.staff-login {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #8B4513 0%, #A0522D 50%, #D2691E 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-container {
+  background: rgba(255, 248, 240, 0.95);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(139, 69, 19, 0.3);
+  width: 100%;
+  max-width: 450px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(210, 105, 30, 0.3);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.logo-icon {
+  font-size: 40px;
+  background: linear-gradient(135deg, #8B4513, #D2691E);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.login-header h1 {
+  margin: 0;
+  color: #5D4037;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.login-subtitle {
+  color: #795548;
+  margin: 0;
+  font-size: 14px;
+}
+
+.login-form {
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #5D4037;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid rgba(210, 105, 30, 0.3);
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background: rgba(255, 253, 250, 0.9);
+  color: #5D4037;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #8B4513;
+  box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.1);
+}
+
+.form-group input:disabled {
+  background: rgba(210, 105, 30, 0.1);
+  color: #A1887F;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background: rgba(244, 67, 54, 0.1);
+  color: #C62828;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(244, 67, 54, 0.2);
+  margin-bottom: 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #8B4513, #A0522D);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.login-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #A0522D, #8B4513);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(139, 69, 19, 0.3);
+}
+
+.login-btn:disabled {
+  background: #BCAAA4;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.spinner-small {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.demo-accounts {
+  background: rgba(210, 105, 30, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(210, 105, 30, 0.2);
+  margin-bottom: 20px;
+}
+
+.demo-accounts h3 {
+  margin: 0 0 15px 0;
+  color: #5D4037;
+  font-size: 16px;
+  text-align: center;
+}
+
+.demo-account {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: rgba(255, 253, 250, 0.8);
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border: 1px solid rgba(210, 105, 30, 0.1);
+}
+
+.demo-account:last-child {
+  margin-bottom: 0;
+}
+
+.demo-account span {
+  font-size: 12px;
+  color: #795548;
+}
+
+.fill-btn {
+  background: rgba(139, 69, 19, 0.2);
+  color: #5D4037;
+  border: 1px solid rgba(139, 69, 19, 0.3);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fill-btn:hover:not(:disabled) {
+  background: rgba(139, 69, 19, 0.3);
+}
+
+.fill-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.login-footer {
+  text-align: center;
+  color: #795548;
+  font-size: 12px;
+}
+
+.login-footer p {
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 30px 20px;
+    margin: 10px;
+  }
+
+  .logo {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .logo-icon {
+    font-size: 32px;
+  }
+
+  .login-header h1 {
+    font-size: 24px;
+  }
+
+  .demo-account {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .fill-btn {
+    width: 100%;
+  }
+}
+/* Thêm các style mới vào cuối file StaffLogin.css */
+
+/* Nút chuyển đổi mode */
+.switch-mode {
+  text-align: center;
+  margin: 20px 0;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.switch-btn {
+  background: none;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.switch-btn:hover {
+  color: #0056b3;
+}
+
+.switch-btn:disabled {
+  color: #6c757d;
+  cursor: not-allowed;
+}
+
+/* Success message */
+.success-message {
+  background: #d4edda;
+  color: #155724;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #c3e6cb;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Nút đăng ký */
+.register-btn {
+  background: linear-gradient(135deg, #28a745, #20c997) !important;
+}
+
+.register-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #218838, #1e7e34) !important;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .switch-mode {
+    margin: 15px 0;
+    padding: 12px;
+  }
+}
